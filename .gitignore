@@ -1,5 +1,5 @@
 /vendor/
-/etc/
+/etc/config.php
 /nbproject/
 /composer.lock
 /test/secrets.php

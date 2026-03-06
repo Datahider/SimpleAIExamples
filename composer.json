@@ -3,17 +3,18 @@
     "description": "Examples for Simple AI Agent",
     "type": "project",
     "license": "MIT",
-    "minimum-stability": "beta",
+    "minimum-stability": "dev",
     "authors": [
         {
             "name": "drweb",
             "email": "pio@pio.su"
         }
     ],
+    
     "require": {
         "php": "^8.1",
-        "losthost/simple-ai-core": "^1.0",
-        "losthost/simple-ai-provider-openai": "^1.0"
+        "losthost/simple-ai-core": "dev-master",
+        "losthost/simple-ai-provider-openai": "dev-master"
     },
     "autoload": {
         "psr-4": {
