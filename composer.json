@@ -14,11 +14,12 @@
     "require": {
         "php": "^8.1",
         "losthost/simple-ai-core": "dev-master",
-        "losthost/simple-ai-provider-openai": "dev-master"
+        "losthost/simple-ai-provider-openai": "dev-master",
+        "losthost/simple-ai-provider-deepseek": "dev-master"
     },
     "autoload": {
         "psr-4": {
-            "losthost\\SimpleAI\\Examples\\": "src/"
+            "losthost\\SimpleAI\\Examples\\": "examples/"
         }
     }
 }

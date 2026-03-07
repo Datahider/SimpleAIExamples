@@ -14,6 +14,7 @@ $agent = SimpleAIAgent::build()
         ->setProvider('openai', OPENAI_API_KEY)
         ->setModel('gpt-4o')
         ->setUserId(1)
+        ->setDialogId(0)
         ->setTimeout(180);
 
 echo "Press <Enter> 3 times to send your message:\n";

@@ -4,12 +4,14 @@ use losthost\SimpleAI\SimpleAIAgent;
 use losthost\DB\DB;
 use losthost\SimpleAI\data\DBContext;
 
-require '../../vendor/autoload.php';
-require '../../etc/config.php'; // set $deepseek_api_key
+require '../vendor/autoload.php';
+require '../etc/config.php'; // see ../etc/config.example.php
 
 DB::connect(DB_HOST, DB_USER, DB_PASS, DB_NAME, DB_PREFIX);
 
 $agent = SimpleAIAgent::build(OPENAI_API_KEY)
+        ->setProvider('openai', OPENAI_API_KEY)
+        ->setModel('gpt-4o')
         ->setUserId(1)
         ->setDialogId(2)
         ->setTimeout(1)

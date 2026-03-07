@@ -1,6 +1,6 @@
 <?php
 
-namespace losthost\SimpleAI\examples\tools;
+namespace losthost\SimpleAI\Examples\tools;
 
 use losthost\SimpleAI\types\abstract\AbstractAITool;
 use losthost\SimpleAI\types\Parameters;

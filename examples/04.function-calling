@@ -5,17 +5,19 @@ use losthost\DB\DB;
 use losthost\SimpleAI\types\Context;
 use losthost\SimpleAI\SimpleAIFunction;
 
-require '../../vendor/autoload.php';
-require '../../etc/config.php'; // set $deepseek_api_key
+require '../vendor/autoload.php';
+require '../etc/config.php'; // see ../etc/config.example.php
 
 // SimpleAIAgent uses losthost\DB\DB to access it's database
 DB::connect(DB_HOST, DB_USER, DB_PASS, DB_NAME, DB_PREFIX);
 
 $agent = SimpleAIAgent::build(OPENAI_API_KEY)
+        ->setProvider('openai', OPENAI_API_KEY)
+        ->setModel('gpt-4o')
         ->setUserId(1)
         ->setTimeout(180)
         ->setDialogId(4)
-        ->addTool(losthost\SimpleAI\examples\tools\GetUTCTime::create());
+        ->addTool(losthost\SimpleAI\Examples\tools\GetUTCTime::create());
 
 echo "Press <Enter> 3 times to send your message:\n";
 while (true) {
